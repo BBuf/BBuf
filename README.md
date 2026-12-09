@@ -13,20 +13,20 @@
 </a>
 </p>
 
-I’m **Xiaoyu Zhang** (BBuf), a core developer of SGLang working on LLM inference at RadixArk. I build profiling tools for coding agents and keep a notebook on GPU kernels.
+I’m **Xiaoyu Zhang** (BBuf). I work on LLM inference and GPU kernels at RadixArk.
 
 The cover replays SGLang’s git history. Each building is a file, and it turns orange when one of my commits touches it. Claude wrote the code for the interactive city and its companion film. [Explore the city →](https://bbuf.github.io/sglang-rings/?u=BBuf&lang=en)
 
 ## Selected projects
 
-- **[tvm_mlir_learn](https://github.com/BBuf/tvm_mlir_learn)** · My compiler notebook. Follow a matrix multiply through MLIR lowering, or change a TVM schedule and inspect the generated code.
-- **[how-to-optim-algorithm-in-cuda](https://github.com/BBuf/how-to-optim-algorithm-in-cuda)** · My CUDA notebook. I trace memory accesses in handwritten kernels and collect the CuTe, Triton and PTX articles I return to. [Field notes](https://github.com/BBuf/how-to-optim-algorithm-in-cuda/blob/master/large-language-model/README.md) · [Reading list](https://github.com/BBuf/how-to-optim-algorithm-in-cuda/blob/master/RESOURCES.md)
-- **[SGLang](https://github.com/sgl-project/sglang)** · I work on serving and diffusion. For SANA-Video, I fused the operations that apply rotary embeddings to queries and keys. [Read the patch](https://github.com/sgl-project/sglang/pull/55573)
-- **[cache-dit](https://github.com/vipshop/cache-dit)** · I contributed a fix for a FLUX.2 hang. Removing a rank-local cache kept every GPU rank participating in the same collective. [Read the fix](https://github.com/vipshop/cache-dit/pull/761)
+- **[tvm_mlir_learn](https://github.com/BBuf/tvm_mlir_learn)** · Author of hands-on guides to TVM and MLIR, covering compiler IR, scheduling, and code generation.
+- **[how-to-optim-algorithm-in-cuda](https://github.com/BBuf/how-to-optim-algorithm-in-cuda)** · Author and curator of GPU kernel experiments and inference optimization notes covering CUDA, CuTe, and Triton.
+- **[SGLang](https://github.com/sgl-project/sglang)** · Maintainer for GPU kernels and diffusion inference.
+- **[cache-dit](https://github.com/vipshop/cache-dit)** · Contributor. I built the serving API for image and video generation and added GPU profiling.
 
 ## How I work with agents
 
-When I give a coding agent a Torch trace, I want to see which kernel supports its recommendation. A contributor caught our profiler suggesting MoE fusion on a dense model because names like `silu` and `topk` matched. The skill now checks for MoE evidence before making that suggestion. [Profiler skill](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS/tree/main/skills/llm-torch-profiler-analysis) · [The bug and its regression tests](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS/pull/204)
+I build [skills for coding agents](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS) to profile GPU workloads, benchmark LLM serving, and validate support for new models. I use their traces and benchmark results to decide which optimizations to keep.
 
 ## Elsewhere
 
