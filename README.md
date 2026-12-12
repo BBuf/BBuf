@@ -19,14 +19,17 @@ The cover replays SGLang’s git history. Each building is a file, and it turns 
 
 ## Selected projects
 
-- **[tvm_mlir_learn](https://github.com/BBuf/tvm_mlir_learn)** · Author of hands-on guides to TVM and MLIR, covering compiler IR, scheduling, and code generation.
-- **[how-to-optim-algorithm-in-cuda](https://github.com/BBuf/how-to-optim-algorithm-in-cuda)** · Author and curator of GPU kernel experiments and inference optimization notes covering CUDA, CuTe, and Triton.
-- **[SGLang](https://github.com/sgl-project/sglang)** · Maintainer for GPU kernels and diffusion inference.
-- **[cache-dit](https://github.com/vipshop/cache-dit)** · Contributor. I built the serving API for image and video generation and added GPU profiling.
+| Project | My role | What I work on |
+| :--- | :--- | :--- |
+| [AI Infra Skills](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS) | Author | Tools that let coding agents trace GPU workloads, compare serving configurations, and plan support for new models. |
+| [SGLang](https://github.com/sgl-project/sglang) | Maintainer | GPU kernels and diffusion inference. |
+| [cache-dit](https://github.com/vipshop/cache-dit) | Contributor | The serving API for image and video generation, and GPU profiling. |
+| [CUDA kernel experiments](https://github.com/BBuf/how-to-optim-algorithm-in-cuda) | Author and curator | CUDA, CuTe, and Triton implementations, with [exercises](https://github.com/BBuf/how-to-optim-algorithm-in-cuda/blob/master/cuda-kernels/learning-routes.md) on memory access, layout, and dispatch. |
+| [TVM and MLIR](https://github.com/BBuf/tvm_mlir_learn) | Author | Experiments that follow a program from compiler IR through scheduling to generated code. |
 
 ## How I work with agents
 
-I build [skills for coding agents](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS) to profile GPU workloads, benchmark LLM serving, and validate support for new models. I use their traces and benchmark results to decide which optimizations to keep.
+I ask an agent to [trace a model change back to its PR](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS/tree/main/model-pr-optimization-history), then [check which kernels actually ran](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS/tree/main/skills/llm-torch-profiler-analysis/examples/qwen4-ple). I review the outputs and [benchmark the same workload](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS/tree/main/skills/llm-serving-auto-benchmark) without the profiler before deciding what to keep.
 
 ## Elsewhere
 
