@@ -13,24 +13,21 @@
 </a>
 </p>
 
-I’m **Xiaoyu Zhang** (BBuf). I work on LLM inference and GPU kernels at RadixArk.
+[Explore the city →](https://bbuf.github.io/sglang-rings/?u=BBuf&lang=en) Each building is a file in SGLang. Orange marks the files I’ve changed.
 
-The cover replays SGLang’s git history. Each building is a file, and it turns orange when one of my commits touches it. Claude wrote the code for the interactive city and its companion film. [Explore the city →](https://bbuf.github.io/sglang-rings/?u=BBuf&lang=en)
+**Inference** · I maintain [SGLang](https://github.com/sgl-project/sglang) and contribute to [cache-dit](https://github.com/vipshop/cache-dit), mostly on GPU kernels and diffusion inference.
 
-## Selected projects
+**Profiling** · I built [AI Infra Skills](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS). Try [four Qwen4 traces](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS/tree/main/skills/llm-torch-profiler-analysis/examples/qwen4-ple) to see when the fused kernel actually ran.
 
-| Project | My role | What I work on |
-| :--- | :--- | :--- |
-| [AI Infra Skills](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS) | Author | Tools that let coding agents trace GPU workloads, compare serving configurations, and plan support for new models. |
-| [SGLang](https://github.com/sgl-project/sglang) | Maintainer | GPU kernels and diffusion inference. |
-| [cache-dit](https://github.com/vipshop/cache-dit) | Contributor | The serving API for image and video generation, and GPU profiling. |
-| [CUDA kernel experiments](https://github.com/BBuf/how-to-optim-algorithm-in-cuda) | Author and curator | CUDA, CuTe, and Triton implementations, with [exercises](https://github.com/BBuf/how-to-optim-algorithm-in-cuda/blob/master/cuda-kernels/learning-routes.md) on memory access, layout, and dispatch. |
-| [TVM and MLIR](https://github.com/BBuf/tvm_mlir_learn) | Author | Experiments that follow a program from compiler IR through scheduling to generated code. |
+**Learning** · Work through my [CUDA exercises](https://github.com/BBuf/how-to-optim-algorithm-in-cuda/blob/master/cuda-kernels/learning-routes.md) or follow a program from [TVM and MLIR](https://github.com/BBuf/tvm_mlir_learn) to generated code.
 
-## How I work with agents
+<details>
+<summary>How I work with agents</summary>
 
 I ask an agent to [trace a model change back to its PR](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS/tree/main/model-pr-optimization-history), then [check which kernels actually ran](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS/tree/main/skills/llm-torch-profiler-analysis/examples/qwen4-ple). I review the outputs and [benchmark the same workload](https://github.com/BBuf/AI-Infra-Auto-Driven-SKILLS/tree/main/skills/llm-serving-auto-benchmark) without the profiler before deciding what to keep.
 
-## Elsewhere
+Claude wrote the code for the interactive city and its companion film.
+
+</details>
 
 [Zhihu column](https://www.zhihu.com/column/giantpandacv) · [RedNote](https://www.xiaohongshu.com/user/profile/69df06060000000034019365) · [WeChat Official Account](https://open.weixin.qq.com/qr/code?username=BBuf233) · [Bilibili](https://space.bilibili.com/30455390)
